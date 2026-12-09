@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeonCanvas — HTML5 Smiley &amp; Sketch Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="studio">
+    <header class="studio-head">
+      <div>
+        <span class="tag">EX.07 &bull; HTML5 CANVAS</span>
+        <h1>NeonCanvas Smiley &amp; Sketch Studio</h1>
+      </div>
+      <div class="head-actions">
+        <button id="btn-smiley" class="action-btn primary" type="button">Draw Smiley</button>
+        <button id="btn-clear" class="action-btn" type="button">Clear</button>
+        <button id="btn-save" class="action-btn" type="button">Save PNG</button>
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="Drawing tools">
+      <div class="tool-group">
+        <button id="tool-brush" class="tool-btn active" type="button">Brush</button>
+        <button id="tool-eraser" class="tool-btn" type="button">Eraser</button>
+      </div>
+
+      <div class="tool-group swatches" aria-label="Color palette">
+        <button class="swatch active" data-color="#2563eb" style="--c:#2563eb" title="Cobalt Blue" type="button"></button>
+        <button class="swatch" data-color="#ec4899" style="--c:#ec4899" title="Neon Pink" type="button"></button>
+        <button class="swatch" data-color="#10b981" style="--c:#10b981" title="Emerald" type="button"></button>
+        <button class="swatch" data-color="#f59e0b" style="--c:#f59e0b" title="Amber" type="button"></button>
+        <button class="swatch" data-color="#7c3aed" style="--c:#7c3aed" title="Violet" type="button"></button>
+        <button class="swatch" data-color="#111827" style="--c:#111827" title="Charcoal" type="button"></button>
+        <input id="color-picker" type="color" value="#2563eb" aria-label="Custom color">
+      </div>
+
+      <div class="tool-group size-wrap">
+        <label for="brush-size">Size: <strong id="size-val">5px</strong></label>
+        <input id="brush-size" type="range" min="2" max="24" value="5">
+      </div>
+    </section>
+
+    <div class="canvas-stage">
+      <canvas id="sketch-canvas" width="760" height="460"></canvas>
+    </div>
+
+    <footer class="studio-foot">
+      <span>Draw freely with your mouse or click <strong>Draw Smiley</strong> to render the HTML5 Canvas smiley face.</span>
+      <span id="status-readout">Tool: Brush &bull; 5px</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
